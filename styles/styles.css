@@ -208,6 +208,7 @@ button.secondary {
   background-color: unset;
   border: 2px solid currentcolor;
   color: var(--text-color);
+
   &:hover,
   &:active {
     background-color: var(--link-hover-color);
